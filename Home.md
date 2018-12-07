@@ -6,9 +6,9 @@ This plugin adds new Fields in the **Custom Fields** of type **List** configurat
 
 ***
 
-![2 New fields](https://github.com/Smile-SA/redmine_smile_list_cf_possible_values_filter/blob/master/documentation/list_custom_field_configuration_EN.png)
+<kbd>![2 New fields](https://github.com/Smile-SA/redmine_smile_list_cf_possible_values_filter/blob/master/documentation/list_custom_field_configuration_EN.png)</kbd>
 
 ***
 
-![2 New fields](https://github.com/Smile-SA/redmine_smile_list_cf_possible_values_filter/blob/master/documentation/list_custom_field_configuration_FR.png)
+<kbd>![2 New fields](https://github.com/Smile-SA/redmine_smile_list_cf_possible_values_filter/blob/master/documentation/list_custom_field_configuration_FR.png)</kbd>
 
